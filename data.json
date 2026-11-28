@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-11-28T12:17:07.156260",
-  "actualizado_vzla": "2026-11-28 08:17:07 -04",
+  "timestamp_utc": "2026-11-28T20:21:50.862500",
+  "actualizado_vzla": "2026-11-28 16:21:50 -04",
   "compra_segundo": {
-    "price": 1099.999,
-    "name": "EconomistExpertDani"
+    "price": 1086.896,
+    "name": "EASYMONE7"
   },
   "venta_maxima": {
-    "price": 1096.0,
-    "name": "TH3K1NGP2P"
+    "price": 1087.001,
+    "name": "SEGUROS_LLC"
   },
-  "promedio": 1098.0,
+  "promedio": 1086.95,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
