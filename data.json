@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-11-29T09:20:29.281034",
-  "actualizado_vzla": "2026-11-29 05:20:29 -04",
+  "timestamp_utc": "2026-11-29T18:02:51.637710",
+  "actualizado_vzla": "2026-11-29 14:02:51 -04",
   "compra_segundo": {
-    "price": 1093.999,
-    "name": "係唔係我"
+    "price": 1089.79,
+    "name": "MolinaJP_"
   },
   "venta_maxima": {
-    "price": 1086.5,
-    "name": "NNcambios"
+    "price": 1089.0,
+    "name": "活着的价值"
   },
-  "promedio": 1090.25,
+  "promedio": 1089.39,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
