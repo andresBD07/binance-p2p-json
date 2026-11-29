@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-11-28T20:21:50.862500",
-  "actualizado_vzla": "2026-11-28 16:21:50 -04",
+  "timestamp_utc": "2026-11-29T01:29:00.867777",
+  "actualizado_vzla": "2026-11-28 21:29:00 -04",
   "compra_segundo": {
-    "price": 1086.896,
-    "name": "EASYMONE7"
+    "price": 1090.999,
+    "name": "Aioria1508"
   },
   "venta_maxima": {
-    "price": 1087.001,
-    "name": "SEGUROS_LLC"
+    "price": 1092.0,
+    "name": "Rufus542"
   },
-  "promedio": 1086.95,
+  "promedio": 1091.5,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
