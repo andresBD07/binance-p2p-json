@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-11-29T01:29:00.867777",
-  "actualizado_vzla": "2026-11-28 21:29:00 -04",
+  "timestamp_utc": "2026-11-29T09:20:29.281034",
+  "actualizado_vzla": "2026-11-29 05:20:29 -04",
   "compra_segundo": {
-    "price": 1090.999,
-    "name": "Aioria1508"
+    "price": 1093.999,
+    "name": "係唔係我"
   },
   "venta_maxima": {
-    "price": 1092.0,
-    "name": "Rufus542"
+    "price": 1086.5,
+    "name": "NNcambios"
   },
-  "promedio": 1091.5,
+  "promedio": 1090.25,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
