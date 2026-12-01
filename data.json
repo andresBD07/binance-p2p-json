@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-11-30T21:19:09.619253",
-  "actualizado_vzla": "2026-11-30 17:19:09 -04",
+  "timestamp_utc": "2026-12-01T10:00:57.349972",
+  "actualizado_vzla": "2026-12-01 06:00:57 -04",
   "compra_segundo": {
-    "price": 1048.388,
-    "name": "JDVR_05"
+    "price": 1064.0,
+    "name": "-Ledger-"
   },
   "venta_maxima": {
-    "price": 1051.5,
-    "name": "MoralesCorp"
+    "price": 1057.0,
+    "name": "BitcoinPrimeX"
   },
-  "promedio": 1049.94,
+  "promedio": 1060.5,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
