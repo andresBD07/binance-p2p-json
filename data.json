@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-04T07:04:33.088581",
-  "actualizado_vzla": "2026-12-04 03:04:33 -04",
+  "timestamp_utc": "2026-12-04T15:53:34.985331",
+  "actualizado_vzla": "2026-12-04 11:53:34 -04",
   "compra_segundo": {
-    "price": 1089.0,
-    "name": "cambiosaular"
+    "price": 1080.855,
+    "name": "TioRico699"
   },
   "venta_maxima": {
-    "price": 1083.0,
-    "name": "GGoitia_"
+    "price": 1093.5,
+    "name": "蛋糕是个谎言"
   },
-  "promedio": 1086.0,
+  "promedio": 1087.18,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
