@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-04T15:53:34.985331",
-  "actualizado_vzla": "2026-12-04 11:53:34 -04",
+  "timestamp_utc": "2026-12-04T23:01:22.836441",
+  "actualizado_vzla": "2026-12-04 19:01:22 -04",
   "compra_segundo": {
-    "price": 1080.855,
-    "name": "TioRico699"
+    "price": 1090.2,
+    "name": "Anderema"
   },
   "venta_maxima": {
-    "price": 1093.5,
-    "name": "蛋糕是个谎言"
+    "price": 1105.0,
+    "name": " Blessed "
   },
-  "promedio": 1087.18,
+  "promedio": 1097.6,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
