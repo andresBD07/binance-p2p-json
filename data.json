@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-04T23:01:22.836441",
-  "actualizado_vzla": "2026-12-04 19:01:22 -04",
+  "timestamp_utc": "2026-12-05T04:14:11.767154",
+  "actualizado_vzla": "2026-12-05 00:14:11 -04",
   "compra_segundo": {
-    "price": 1090.2,
-    "name": "Anderema"
+    "price": 1103.971,
+    "name": "Lemon7714"
   },
   "venta_maxima": {
     "price": 1105.0,
     "name": " Blessed "
   },
-  "promedio": 1097.6,
+  "promedio": 1104.49,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
