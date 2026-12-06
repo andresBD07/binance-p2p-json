@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-06T02:40:10.828559",
-  "actualizado_vzla": "2026-12-05 22:40:10 -04",
+  "timestamp_utc": "2026-12-06T10:55:42.126696",
+  "actualizado_vzla": "2026-12-06 06:55:42 -04",
   "compra_segundo": {
-    "price": 1093.99,
-    "name": "Vicky-Express"
+    "price": 1094.5,
+    "name": "Anderema"
   },
   "venta_maxima": {
     "price": 1094.0,
     "name": "IntiWatana"
   },
-  "promedio": 1093.99,
+  "promedio": 1094.25,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
