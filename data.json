@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-06T10:55:42.126696",
-  "actualizado_vzla": "2026-12-06 06:55:42 -04",
+  "timestamp_utc": "2026-12-06T19:09:03.048476",
+  "actualizado_vzla": "2026-12-06 15:09:03 -04",
   "compra_segundo": {
-    "price": 1094.5,
-    "name": "Anderema"
+    "price": 1088.78,
+    "name": "圎Sushi"
   },
   "venta_maxima": {
-    "price": 1094.0,
-    "name": "IntiWatana"
+    "price": 1086.71,
+    "name": "TH3K1NGP2P"
   },
-  "promedio": 1094.25,
+  "promedio": 1087.74,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
