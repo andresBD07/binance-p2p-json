@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-06T19:09:03.048476",
-  "actualizado_vzla": "2026-12-06 15:09:03 -04",
+  "timestamp_utc": "2026-12-07T01:13:22.237029",
+  "actualizado_vzla": "2026-12-06 21:13:22 -04",
   "compra_segundo": {
-    "price": 1088.78,
-    "name": "圎Sushi"
+    "price": 1083.889,
+    "name": "OikonomiaDigital"
   },
   "venta_maxima": {
-    "price": 1086.71,
-    "name": "TH3K1NGP2P"
+    "price": 1082.001,
+    "name": "贝HarveySpecter贝"
   },
-  "promedio": 1087.74,
+  "promedio": 1082.94,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
