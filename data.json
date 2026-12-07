@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-07T09:55:48.622810",
-  "actualizado_vzla": "2026-12-07 05:55:48 -04",
+  "timestamp_utc": "2026-12-07T23:43:29.122664",
+  "actualizado_vzla": "2026-12-07 19:43:29 -04",
   "compra_segundo": {
     "price": 1085.0,
-    "name": "VITRIOL33"
+    "name": "现在从这里开始"
   },
   "venta_maxima": {
-    "price": 1080.2,
-    "name": "Gatsby_24"
+    "price": 1084.5,
+    "name": "LosSsoul"
   },
-  "promedio": 1082.6,
+  "promedio": 1084.75,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
