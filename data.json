@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-07T01:13:22.237029",
-  "actualizado_vzla": "2026-12-06 21:13:22 -04",
+  "timestamp_utc": "2026-12-07T09:55:48.622810",
+  "actualizado_vzla": "2026-12-07 05:55:48 -04",
   "compra_segundo": {
-    "price": 1083.889,
-    "name": "OikonomiaDigital"
+    "price": 1085.0,
+    "name": "VITRIOL33"
   },
   "venta_maxima": {
-    "price": 1082.001,
-    "name": "贝HarveySpecter贝"
+    "price": 1080.2,
+    "name": "Gatsby_24"
   },
-  "promedio": 1082.94,
+  "promedio": 1082.6,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
