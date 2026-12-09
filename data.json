@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-08T20:54:21.526523",
-  "actualizado_vzla": "2026-12-08 16:54:21 -04",
+  "timestamp_utc": "2026-12-09T05:23:17.768236",
+  "actualizado_vzla": "2026-12-09 01:23:17 -04",
   "compra_segundo": {
-    "price": 1098.477,
-    "name": "_SELOPE1975_"
+    "price": 1103.9,
+    "name": "Osca26"
   },
   "venta_maxima": {
-    "price": 1097.5,
-    "name": "Yamato-Exchange"
+    "price": 1099.0,
+    "name": "贝HarveySpecter贝"
   },
-  "promedio": 1097.99,
+  "promedio": 1101.45,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
