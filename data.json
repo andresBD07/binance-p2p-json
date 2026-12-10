@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-09T19:16:13.029765",
-  "actualizado_vzla": "2026-12-09 15:16:13 -04",
+  "timestamp_utc": "2026-12-10T08:22:24.421220",
+  "actualizado_vzla": "2026-12-10 04:22:24 -04",
   "compra_segundo": {
-    "price": 1101.899,
-    "name": "Edw_Crypto"
+    "price": 1109.995,
+    "name": "Sbcambios"
   },
   "venta_maxima": {
-    "price": 1103.0,
-    "name": "-ROMA-"
+    "price": 1104.0,
+    "name": "VamosPArriba_"
   },
-  "promedio": 1102.45,
+  "promedio": 1107.0,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
