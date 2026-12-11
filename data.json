@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-11T01:48:25.717368",
-  "actualizado_vzla": "2026-12-10 21:48:25 -04",
+  "timestamp_utc": "2026-12-11T17:17:01.640782",
+  "actualizado_vzla": "2026-12-11 13:17:01 -04",
   "compra_segundo": {
-    "price": 1102.489,
-    "name": "VenezuelaCambios"
+    "price": 1080.0,
+    "name": "GabyGaby12"
   },
   "venta_maxima": {
-    "price": 1102.2,
-    "name": "Bianchiplus"
+    "price": 1080.21,
+    "name": "DayExpress1"
   },
-  "promedio": 1102.34,
+  "promedio": 1080.11,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
