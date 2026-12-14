@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-13T14:03:56.424214",
-  "actualizado_vzla": "2026-12-13 10:03:56 -04",
+  "timestamp_utc": "2026-12-14T04:59:43.693152",
+  "actualizado_vzla": "2026-12-14 00:59:43 -04",
   "compra_segundo": {
-    "price": 1096.0,
-    "name": "Musicoin"
+    "price": 1094.5,
+    "name": "JesusGil"
   },
   "venta_maxima": {
-    "price": 1093.6,
-    "name": "-JPMorgan-"
+    "price": 1090.0,
+    "name": "ArepaConCafe"
   },
-  "promedio": 1094.8,
+  "promedio": 1092.25,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
