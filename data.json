@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-15T16:06:15.202658",
-  "actualizado_vzla": "2026-12-15 12:06:15 -04",
+  "timestamp_utc": "2026-12-16T07:41:35.396508",
+  "actualizado_vzla": "2026-12-16 03:41:35 -04",
   "compra_segundo": {
-    "price": 1063.3,
-    "name": "Ahmadd06"
+    "price": 1063.0,
+    "name": "JG-18Dembouz"
   },
   "venta_maxima": {
-    "price": 1062.0,
-    "name": "-APEX-"
+    "price": 1056.86,
+    "name": "MandoCripto"
   },
-  "promedio": 1062.65,
+  "promedio": 1059.93,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
