@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-16T07:41:35.396508",
-  "actualizado_vzla": "2026-12-16 03:41:35 -04",
+  "timestamp_utc": "2026-12-16T18:25:27.984518",
+  "actualizado_vzla": "2026-12-16 14:25:27 -04",
   "compra_segundo": {
-    "price": 1063.0,
-    "name": "JG-18Dembouz"
+    "price": 1058.9,
+    "name": "MOI_CARD"
   },
   "venta_maxima": {
-    "price": 1056.86,
-    "name": "MandoCripto"
+    "price": 1057.0,
+    "name": "SEGUROS_LLC"
   },
-  "promedio": 1059.93,
+  "promedio": 1057.95,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
