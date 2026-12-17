@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-16T18:25:27.984518",
-  "actualizado_vzla": "2026-12-16 14:25:27 -04",
+  "timestamp_utc": "2026-12-17T00:31:50.887215",
+  "actualizado_vzla": "2026-12-16 20:31:50 -04",
   "compra_segundo": {
-    "price": 1058.9,
-    "name": "MOI_CARD"
+    "price": 1061.6,
+    "name": "Osca26"
   },
   "venta_maxima": {
-    "price": 1057.0,
-    "name": "SEGUROS_LLC"
+    "price": 1058.005,
+    "name": "Trust-Broker"
   },
-  "promedio": 1057.95,
+  "promedio": 1059.8,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
