@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-17T00:31:50.887215",
-  "actualizado_vzla": "2026-12-16 20:31:50 -04",
+  "timestamp_utc": "2026-12-17T06:32:30.168439",
+  "actualizado_vzla": "2026-12-17 02:32:30 -04",
   "compra_segundo": {
-    "price": 1061.6,
-    "name": "Osca26"
+    "price": 1063.99,
+    "name": "P_2_P_Trust"
   },
   "venta_maxima": {
-    "price": 1058.005,
-    "name": "Trust-Broker"
+    "price": 1059.0,
+    "name": "安全与信任"
   },
-  "promedio": 1059.8,
+  "promedio": 1061.49,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
