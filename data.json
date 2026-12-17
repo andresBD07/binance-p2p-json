@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-17T18:41:38.426854",
-  "actualizado_vzla": "2026-12-17 14:41:38 -04",
+  "timestamp_utc": "2026-12-17T22:32:33.332642",
+  "actualizado_vzla": "2026-12-17 18:32:33 -04",
   "compra_segundo": {
-    "price": 1071.0,
-    "name": "Puro lomito"
+    "price": 1070.799,
+    "name": "Latinlf"
   },
   "venta_maxima": {
-    "price": 1067.1,
-    "name": "IngCryptos"
+    "price": 1070.0,
+    "name": "TheOchoa"
   },
-  "promedio": 1069.05,
+  "promedio": 1070.4,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
