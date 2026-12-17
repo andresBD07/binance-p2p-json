@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-17T06:32:30.168439",
-  "actualizado_vzla": "2026-12-17 02:32:30 -04",
+  "timestamp_utc": "2026-12-17T13:43:55.163574",
+  "actualizado_vzla": "2026-12-17 09:43:55 -04",
   "compra_segundo": {
-    "price": 1063.99,
-    "name": "P_2_P_Trust"
+    "price": 1063.0,
+    "name": "Toshiro626"
   },
   "venta_maxima": {
-    "price": 1059.0,
-    "name": "安全与信任"
+    "price": 1062.3,
+    "name": "Catalina"
   },
-  "promedio": 1061.49,
+  "promedio": 1062.65,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
