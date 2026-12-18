@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-18T01:43:45.946081",
-  "actualizado_vzla": "2026-12-17 21:43:45 -04",
+  "timestamp_utc": "2026-12-18T07:20:31.225558",
+  "actualizado_vzla": "2026-12-18 03:20:31 -04",
   "compra_segundo": {
-    "price": 1077.99,
-    "name": "P_2_P_Trust"
+    "price": 1082.7,
+    "name": "CambiosSegurosLB20"
   },
   "venta_maxima": {
-    "price": 1075.0,
-    "name": "VEYCOP茶"
+    "price": 1073.8,
+    "name": "TU_CAMBIO_SEGURO03"
   },
-  "promedio": 1076.49,
+  "promedio": 1078.25,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
