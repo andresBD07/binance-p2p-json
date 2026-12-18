@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-18T07:20:31.225558",
-  "actualizado_vzla": "2026-12-18 03:20:31 -04",
+  "timestamp_utc": "2026-12-18T14:11:17.095303",
+  "actualizado_vzla": "2026-12-18 10:11:17 -04",
   "compra_segundo": {
-    "price": 1082.7,
-    "name": "CambiosSegurosLB20"
+    "price": 1080.0,
+    "name": "BatsaikhanBDV"
   },
   "venta_maxima": {
-    "price": 1073.8,
-    "name": "TU_CAMBIO_SEGURO03"
+    "price": 1077.801,
+    "name": "JB-INVESTMENTS"
   },
-  "promedio": 1078.25,
+  "promedio": 1078.9,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
