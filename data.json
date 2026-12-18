@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-18T18:58:44.629300",
-  "actualizado_vzla": "2026-12-18 14:58:44 -04",
+  "timestamp_utc": "2026-12-18T22:41:39.617838",
+  "actualizado_vzla": "2026-12-18 18:41:39 -04",
   "compra_segundo": {
-    "price": 1076.999,
-    "name": "Rafael Troconis "
+    "price": 1098.79,
+    "name": "_Cyber_Glup_Matrix_-"
   },
   "venta_maxima": {
-    "price": 1075.1,
-    "name": "Rufus542"
+    "price": 1096.0,
+    "name": "Odiseo_09"
   },
-  "promedio": 1076.05,
+  "promedio": 1097.39,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
