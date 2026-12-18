@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-17T22:32:33.332642",
-  "actualizado_vzla": "2026-12-17 18:32:33 -04",
+  "timestamp_utc": "2026-12-18T01:43:45.946081",
+  "actualizado_vzla": "2026-12-17 21:43:45 -04",
   "compra_segundo": {
-    "price": 1070.799,
-    "name": "Latinlf"
+    "price": 1077.99,
+    "name": "P_2_P_Trust"
   },
   "venta_maxima": {
-    "price": 1070.0,
-    "name": "TheOchoa"
+    "price": 1075.0,
+    "name": "VEYCOP茶"
   },
-  "promedio": 1070.4,
+  "promedio": 1076.49,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
