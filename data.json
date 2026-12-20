@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-20T08:27:59.410731",
-  "actualizado_vzla": "2026-12-20 04:27:59 -04",
+  "timestamp_utc": "2026-12-20T14:46:24.827448",
+  "actualizado_vzla": "2026-12-20 10:46:24 -04",
   "compra_segundo": {
-    "price": 1103.5,
-    "name": "SilverTraderX"
+    "price": 1103.3,
+    "name": "TAZ-P2P"
   },
   "venta_maxima": {
-    "price": 1094.5,
-    "name": "PuntoFastUSDT"
+    "price": 1099.111,
+    "name": "DesdeLatam"
   },
-  "promedio": 1099.0,
+  "promedio": 1101.21,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
