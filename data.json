@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-21T17:14:06.488462",
-  "actualizado_vzla": "2026-12-21 13:14:06 -04",
+  "timestamp_utc": "2026-12-21T23:39:40.925905",
+  "actualizado_vzla": "2026-12-21 19:39:40 -04",
   "compra_segundo": {
-    "price": 1087.99,
-    "name": "SEGURIDAD-FINANCIERA"
+    "price": 1091.2,
+    "name": "zoecambios_21"
   },
   "venta_maxima": {
-    "price": 1086.15,
-    "name": "_Vortex12_"
+    "price": 1089.0,
+    "name": "bigmitchum"
   },
-  "promedio": 1087.07,
+  "promedio": 1090.1,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
