@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-20T22:14:22.062643",
-  "actualizado_vzla": "2026-12-20 18:14:22 -04",
+  "timestamp_utc": "2026-12-21T01:22:19.388231",
+  "actualizado_vzla": "2026-12-20 21:22:19 -04",
   "compra_segundo": {
-    "price": 1102.0,
-    "name": "OPABIANCHI"
+    "price": 1101.377,
+    "name": "Julio7M"
   },
   "venta_maxima": {
-    "price": 1099.1,
-    "name": "caguy"
+    "price": 1098.51,
+    "name": "MARACAIBOBTC"
   },
-  "promedio": 1100.55,
+  "promedio": 1099.94,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
