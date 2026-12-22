@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-22T04:17:38.631369",
-  "actualizado_vzla": "2026-12-22 00:17:38 -04",
+  "timestamp_utc": "2026-12-22T11:51:04.745856",
+  "actualizado_vzla": "2026-12-22 07:51:04 -04",
   "compra_segundo": {
-    "price": 1086.95,
-    "name": "GaAle19"
+    "price": 1083.3,
+    "name": "fafis"
   },
   "venta_maxima": {
-    "price": 1081.01,
-    "name": "Atraderspkj"
+    "price": 1080.5,
+    "name": "彡ReinaPepiadaCoin彡"
   },
-  "promedio": 1083.98,
+  "promedio": 1081.9,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
