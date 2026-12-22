@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-22T18:40:21.750831",
-  "actualizado_vzla": "2026-12-22 14:40:21 -04",
+  "timestamp_utc": "2026-12-22T23:34:15.553057",
+  "actualizado_vzla": "2026-12-22 19:34:15 -04",
   "compra_segundo": {
-    "price": 1092.0,
-    "name": "MonkeyCryptoSeguro"
+    "price": 1089.5,
+    "name": "Anderema"
   },
   "venta_maxima": {
-    "price": 1092.0,
-    "name": "CambiosLGZ"
+    "price": 1087.5,
+    "name": "Money77ves"
   },
-  "promedio": 1092.0,
+  "promedio": 1088.5,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
