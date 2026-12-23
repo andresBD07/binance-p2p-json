@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-23T10:56:55.693419",
-  "actualizado_vzla": "2026-12-23 06:56:55 -04",
+  "timestamp_utc": "2026-12-23T17:49:43.818926",
+  "actualizado_vzla": "2026-12-23 13:49:43 -04",
   "compra_segundo": {
-    "price": 1086.0,
-    "name": "eduardo94268"
+    "price": 1085.82,
+    "name": "TuCambio_Ya"
   },
   "venta_maxima": {
-    "price": 1082.3,
-    "name": "DOCTOR_CAMBIO"
+    "price": 1085.0,
+    "name": "-JPMorgan-"
   },
-  "promedio": 1084.15,
+  "promedio": 1085.41,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
