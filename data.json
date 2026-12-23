@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-23T17:49:43.818926",
-  "actualizado_vzla": "2026-12-23 13:49:43 -04",
+  "timestamp_utc": "2026-12-23T22:26:30.589070",
+  "actualizado_vzla": "2026-12-23 18:26:30 -04",
   "compra_segundo": {
-    "price": 1085.82,
-    "name": "TuCambio_Ya"
+    "price": 1091.4,
+    "name": "Trading_professional"
   },
   "venta_maxima": {
-    "price": 1085.0,
-    "name": "-JPMorgan-"
+    "price": 1091.6,
+    "name": "TekaTrade"
   },
-  "promedio": 1085.41,
+  "promedio": 1091.5,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
