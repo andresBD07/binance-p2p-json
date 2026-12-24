@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-24T02:53:23.921008",
-  "actualizado_vzla": "2026-12-23 22:53:23 -04",
+  "timestamp_utc": "2026-12-24T09:55:32.119196",
+  "actualizado_vzla": "2026-12-24 05:55:32 -04",
   "compra_segundo": {
-    "price": 1106.6,
-    "name": "BestCriptoExchange"
+    "price": 1108.799,
+    "name": "Jota_VLC"
   },
   "venta_maxima": {
-    "price": 1108.0,
-    "name": "DONTUBO"
+    "price": 1103.2,
+    "name": "hc-investings"
   },
-  "promedio": 1107.3,
+  "promedio": 1106.0,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
