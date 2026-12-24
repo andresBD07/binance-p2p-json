@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-24T17:08:48.629008",
-  "actualizado_vzla": "2026-12-24 13:08:48 -04",
+  "timestamp_utc": "2026-12-24T21:59:22.304719",
+  "actualizado_vzla": "2026-12-24 17:59:22 -04",
   "compra_segundo": {
-    "price": 1103.999,
-    "name": "KittyTrader16"
+    "price": 1101.86,
+    "name": "CriptoQueen27"
   },
   "venta_maxima": {
-    "price": 1104.2,
-    "name": "-ROMA-"
+    "price": 1103.5,
+    "name": "贝HarveySpecter贝"
   },
-  "promedio": 1104.1,
+  "promedio": 1102.68,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
