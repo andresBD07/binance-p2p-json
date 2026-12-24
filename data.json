@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-24T09:55:32.119196",
-  "actualizado_vzla": "2026-12-24 05:55:32 -04",
+  "timestamp_utc": "2026-12-24T17:08:48.629008",
+  "actualizado_vzla": "2026-12-24 13:08:48 -04",
   "compra_segundo": {
-    "price": 1108.799,
-    "name": "Jota_VLC"
+    "price": 1103.999,
+    "name": "KittyTrader16"
   },
   "venta_maxima": {
-    "price": 1103.2,
-    "name": "hc-investings"
+    "price": 1104.2,
+    "name": "-ROMA-"
   },
-  "promedio": 1106.0,
+  "promedio": 1104.1,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
