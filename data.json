@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-23T22:26:30.589070",
-  "actualizado_vzla": "2026-12-23 18:26:30 -04",
+  "timestamp_utc": "2026-12-24T02:53:23.921008",
+  "actualizado_vzla": "2026-12-23 22:53:23 -04",
   "compra_segundo": {
-    "price": 1091.4,
-    "name": "Trading_professional"
+    "price": 1106.6,
+    "name": "BestCriptoExchange"
   },
   "venta_maxima": {
-    "price": 1091.6,
-    "name": "TekaTrade"
+    "price": 1108.0,
+    "name": "DONTUBO"
   },
-  "promedio": 1091.5,
+  "promedio": 1107.3,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
