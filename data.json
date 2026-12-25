@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-25T16:46:05.144119",
-  "actualizado_vzla": "2026-12-25 12:46:05 -04",
+  "timestamp_utc": "2026-12-25T21:40:56.257870",
+  "actualizado_vzla": "2026-12-25 17:40:56 -04",
   "compra_segundo": {
-    "price": 1127.0,
-    "name": "godthisgoodoff "
+    "price": 1113.8,
+    "name": "TioRico699"
   },
   "venta_maxima": {
-    "price": 1122.501,
-    "name": "Josebat23"
+    "price": 1113.503,
+    "name": "BalduinoIV"
   },
-  "promedio": 1124.75,
+  "promedio": 1113.65,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
