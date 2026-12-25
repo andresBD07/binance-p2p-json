@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-25T09:24:40.117096",
-  "actualizado_vzla": "2026-12-25 05:24:40 -04",
+  "timestamp_utc": "2026-12-25T16:46:05.144119",
+  "actualizado_vzla": "2026-12-25 12:46:05 -04",
   "compra_segundo": {
-    "price": 1109.999,
-    "name": "ArepaConCafe"
+    "price": 1127.0,
+    "name": "godthisgoodoff "
   },
   "venta_maxima": {
-    "price": 1103.601,
-    "name": "SEGUROS_LLC"
+    "price": 1122.501,
+    "name": "Josebat23"
   },
-  "promedio": 1106.8,
+  "promedio": 1124.75,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
