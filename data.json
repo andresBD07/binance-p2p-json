@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-24T21:59:22.304719",
-  "actualizado_vzla": "2026-12-24 17:59:22 -04",
+  "timestamp_utc": "2026-12-25T02:26:01.715153",
+  "actualizado_vzla": "2026-12-24 22:26:01 -04",
   "compra_segundo": {
-    "price": 1101.86,
-    "name": "CriptoQueen27"
+    "price": 1109.499,
+    "name": "Vicsuscambios"
   },
   "venta_maxima": {
-    "price": 1103.5,
-    "name": "贝HarveySpecter贝"
+    "price": 1107.0,
+    "name": "Capital_Carreno"
   },
-  "promedio": 1102.68,
+  "promedio": 1108.25,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
