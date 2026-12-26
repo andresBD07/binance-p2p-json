@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-26T14:50:46.124455",
-  "actualizado_vzla": "2026-12-26 10:50:46 -04",
+  "timestamp_utc": "2026-12-26T19:14:57.270419",
+  "actualizado_vzla": "2026-12-26 15:14:57 -04",
   "compra_segundo": {
-    "price": 1120.0,
-    "name": "Musicoin"
+    "price": 1121.99,
+    "name": "JA-changes"
   },
   "venta_maxima": {
-    "price": 1120.0,
-    "name": "Brawcoins"
+    "price": 1122.2,
+    "name": "安全与信任"
   },
-  "promedio": 1120.0,
+  "promedio": 1122.1,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
