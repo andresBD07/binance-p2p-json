@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-26T07:58:56.569797",
-  "actualizado_vzla": "2026-12-26 03:58:56 -04",
+  "timestamp_utc": "2026-12-26T14:50:46.124455",
+  "actualizado_vzla": "2026-12-26 10:50:46 -04",
   "compra_segundo": {
-    "price": 1122.5,
-    "name": "PagoListoRapido"
+    "price": 1120.0,
+    "name": "Musicoin"
   },
   "venta_maxima": {
-    "price": 1117.001,
-    "name": "Josebat23"
+    "price": 1120.0,
+    "name": "Brawcoins"
   },
-  "promedio": 1119.75,
+  "promedio": 1120.0,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
