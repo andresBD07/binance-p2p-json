@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-25T21:40:56.257870",
-  "actualizado_vzla": "2026-12-25 17:40:56 -04",
+  "timestamp_utc": "2026-12-26T01:49:45.806969",
+  "actualizado_vzla": "2026-12-25 21:49:45 -04",
   "compra_segundo": {
-    "price": 1113.8,
-    "name": "TioRico699"
+    "price": 1121.0,
+    "name": "Vanguard_Crypto"
   },
   "venta_maxima": {
-    "price": 1113.503,
-    "name": "BalduinoIV"
+    "price": 1118.11,
+    "name": "bmajzoub"
   },
-  "promedio": 1113.65,
+  "promedio": 1119.55,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
