@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-27T08:59:24.830184",
-  "actualizado_vzla": "2026-12-27 04:59:24 -04",
+  "timestamp_utc": "2026-12-27T16:00:47.886902",
+  "actualizado_vzla": "2026-12-27 12:00:47 -04",
   "compra_segundo": {
-    "price": 1119.9,
-    "name": "VegasPagos"
+    "price": 1113.96,
+    "name": "Mustangp2p"
   },
   "venta_maxima": {
-    "price": 1110.6,
-    "name": "inverciones-nv"
+    "price": 1113.0,
+    "name": "VEYCOP茶"
   },
-  "promedio": 1115.25,
+  "promedio": 1113.48,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
