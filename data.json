@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-27T20:35:03.546040",
-  "actualizado_vzla": "2026-12-27 16:35:03 -04",
+  "timestamp_utc": "2026-12-28T00:15:16.784935",
+  "actualizado_vzla": "2026-12-27 20:15:16 -04",
   "compra_segundo": {
-    "price": 1107.978,
-    "name": "AUTOPAY-P2P"
+    "price": 1099.468,
+    "name": "MULTIVENTASBARQTO"
   },
   "venta_maxima": {
-    "price": 1107.3,
-    "name": "Bianchiplus"
+    "price": 1098.499,
+    "name": "_ARAGUANEY_"
   },
-  "promedio": 1107.64,
+  "promedio": 1098.98,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
