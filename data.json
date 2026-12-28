@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-28T00:15:16.784935",
-  "actualizado_vzla": "2026-12-27 20:15:16 -04",
+  "timestamp_utc": "2026-12-28T06:58:51.611923",
+  "actualizado_vzla": "2026-12-28 02:58:51 -04",
   "compra_segundo": {
-    "price": 1099.468,
-    "name": "MULTIVENTASBARQTO"
+    "price": 1102.4,
+    "name": "AC_Cryptochange"
   },
   "venta_maxima": {
-    "price": 1098.499,
-    "name": "_ARAGUANEY_"
+    "price": 1093.0,
+    "name": "Yosedg"
   },
-  "promedio": 1098.98,
+  "promedio": 1097.7,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
