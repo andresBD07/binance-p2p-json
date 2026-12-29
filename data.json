@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-29T08:28:12.828538",
-  "actualizado_vzla": "2026-12-29 04:28:12 -04",
+  "timestamp_utc": "2026-12-29T16:44:07.725068",
+  "actualizado_vzla": "2026-12-29 12:44:07 -04",
   "compra_segundo": {
-    "price": 1106.8,
-    "name": "Yosedg"
+    "price": 1106.5,
+    "name": "walner17"
   },
   "venta_maxima": {
-    "price": 1101.0,
-    "name": "MentalStagnums"
+    "price": 1109.0,
+    "name": "被放逐的狐狸"
   },
-  "promedio": 1103.9,
+  "promedio": 1107.75,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
