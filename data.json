@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-30T10:30:58.103312",
-  "actualizado_vzla": "2026-12-30 06:30:58 -04",
+  "timestamp_utc": "2026-12-30T17:58:31.822285",
+  "actualizado_vzla": "2026-12-30 13:58:31 -04",
   "compra_segundo": {
-    "price": 1107.959,
-    "name": "InverVictM"
+    "price": 1117.0,
+    "name": "CambiosToGo"
   },
   "venta_maxima": {
-    "price": 1103.002,
-    "name": "彡ReinaPepiadaCoin彡"
+    "price": 1121.5,
+    "name": "TH3K1NGP2P"
   },
-  "promedio": 1105.48,
+  "promedio": 1119.25,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
