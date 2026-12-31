@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-30T23:29:46.896222",
-  "actualizado_vzla": "2026-12-30 19:29:46 -04",
+  "timestamp_utc": "2026-12-31T03:50:36.691527",
+  "actualizado_vzla": "2026-12-30 23:50:36 -04",
   "compra_segundo": {
-    "price": 1124.291,
-    "name": "VenezuelaCambios"
+    "price": 1132.3,
+    "name": "TradEr2025_Drjgh"
   },
   "venta_maxima": {
-    "price": 1130.0,
-    "name": "Trust-Broker"
+    "price": 1128.2,
+    "name": "贝HarveySpecter贝"
   },
-  "promedio": 1127.15,
+  "promedio": 1130.25,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
