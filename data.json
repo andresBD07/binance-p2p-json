@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-31T11:50:38.174667",
-  "actualizado_vzla": "2026-12-31 07:50:38 -04",
+  "timestamp_utc": "2026-12-31T19:24:24.666061",
+  "actualizado_vzla": "2026-12-31 15:24:24 -04",
   "compra_segundo": {
-    "price": 1132.89,
-    "name": "不會不會他不會"
+    "price": 1118.0,
+    "name": "NikeTrader"
   },
   "venta_maxima": {
-    "price": 1129.6,
-    "name": "YenderFlashP2P"
+    "price": 1125.0,
+    "name": "Trust-Broker"
   },
-  "promedio": 1131.24,
+  "promedio": 1121.5,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
