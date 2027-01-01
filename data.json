@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2027-01-01T07:52:52.272131",
-  "actualizado_vzla": "2027-01-01 03:52:52 -04",
+  "timestamp_utc": "2027-01-01T16:24:32.809391",
+  "actualizado_vzla": "2027-01-01 12:24:32 -04",
   "compra_segundo": {
-    "price": 1126.999,
-    "name": "ArepaConCafe"
+    "price": 1128.69,
+    "name": "Archi-ton"
   },
   "venta_maxima": {
-    "price": 1118.93,
-    "name": "NUM3R1T0"
+    "price": 1126.0,
+    "name": "AyrtonSenna12"
   },
-  "promedio": 1122.96,
+  "promedio": 1127.35,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
