@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-31T19:24:24.666061",
-  "actualizado_vzla": "2026-12-31 15:24:24 -04",
+  "timestamp_utc": "2027-01-01T00:52:37.835050",
+  "actualizado_vzla": "2026-12-31 20:52:37 -04",
   "compra_segundo": {
-    "price": 1118.0,
-    "name": "NikeTrader"
+    "price": 1124.3,
+    "name": "InverVictM"
   },
   "venta_maxima": {
-    "price": 1125.0,
+    "price": 1135.0,
     "name": "Trust-Broker"
   },
-  "promedio": 1121.5,
+  "promedio": 1129.65,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
