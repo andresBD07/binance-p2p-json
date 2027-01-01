@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2027-01-01T00:52:37.835050",
-  "actualizado_vzla": "2026-12-31 20:52:37 -04",
+  "timestamp_utc": "2027-01-01T07:52:52.272131",
+  "actualizado_vzla": "2027-01-01 03:52:52 -04",
   "compra_segundo": {
-    "price": 1124.3,
-    "name": "InverVictM"
+    "price": 1126.999,
+    "name": "ArepaConCafe"
   },
   "venta_maxima": {
-    "price": 1135.0,
-    "name": "Trust-Broker"
+    "price": 1118.93,
+    "name": "NUM3R1T0"
   },
-  "promedio": 1129.65,
+  "promedio": 1122.96,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
