@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2027-01-01T16:24:32.809391",
-  "actualizado_vzla": "2027-01-01 12:24:32 -04",
+  "timestamp_utc": "2027-01-01T22:24:14.558518",
+  "actualizado_vzla": "2027-01-01 18:24:14 -04",
   "compra_segundo": {
-    "price": 1128.69,
-    "name": "Archi-ton"
+    "price": 1125.9,
+    "name": "Elnegrop2p"
   },
   "venta_maxima": {
-    "price": 1126.0,
-    "name": "AyrtonSenna12"
+    "price": 1125.005,
+    "name": "Trust-Broker"
   },
-  "promedio": 1127.35,
+  "promedio": 1125.45,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
