@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2027-01-01T22:24:14.558518",
-  "actualizado_vzla": "2027-01-01 18:24:14 -04",
+  "timestamp_utc": "2027-01-02T02:50:41.759089",
+  "actualizado_vzla": "2027-01-01 22:50:41 -04",
   "compra_segundo": {
-    "price": 1125.9,
-    "name": "Elnegrop2p"
+    "price": 1127.2,
+    "name": "Jyqz"
   },
   "venta_maxima": {
-    "price": 1125.005,
+    "price": 1125.0,
     "name": "Trust-Broker"
   },
-  "promedio": 1125.45,
+  "promedio": 1126.1,
   "fuente": "Binance P2P (solo comerciantes verificados)"
 }
